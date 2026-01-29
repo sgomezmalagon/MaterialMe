@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="0dp">
+
+        <ImageView
+            android:id="@+id/sportsImageDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/titleDetail"
+            android:text="@string/title_placeholder"
+            android:padding="16dp"
+            style="@style/SportsDetailTitle"
+            android:layout_below="@id/sportsImageDetail"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/newsTitleDetail"
+            android:text="@string/news_placeholder"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            style="@style/SportsDetailText"
+            android:layout_below="@id/titleDetail"
+            android:textColor="?android:textColorSecondary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/subTitleDetail"
+            android:text="@string/sports_info_placeholder"
+            android:padding="16dp"
+            style="@style/SportsDetailText"
+            android:layout_below="@id/newsTitleDetail" />
+
+    </RelativeLayout>
+
+</ScrollView>
+

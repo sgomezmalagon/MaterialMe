@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.android.materialme.app-mergeDebugResources-30:/values-en-rUS/values-en-rUS.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Sergio\\Desktop\\MaterialMeStarter2\\MaterialMe-Starter\\app\\src\\main\\res\\values-en-rUS\\strings.xml",
+                    "from": {
+                        "startLines": "35,21,16,18,19,17",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "1244,843,615,719,770,666",
+                        "endLines": "47,33,16,18,19,17",
+                        "endColumns": "19,19,49,49,69,51",
+                        "endOffsets": "1844,1236,660,764,835,713"
+                    },
+                    "to": {
+                        "startLines": "2,15,28,29,30,31",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,648,1034,1084,1134,1204",
+                        "endLines": "14,27,28,29,30,31",
+                        "endColumns": "19,19,49,49,69,51",
+                        "endOffsets": "643,1029,1079,1129,1199,1251"
+                    }
+                }
+            ]
+        }
+    ]
+}
